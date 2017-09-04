@@ -24,27 +24,14 @@ Please take a look at these other Repos for more information:
 
 ### Tech Stack
 * Client 
-    * [EmberJS](https://emberjs.com/api/)
-    * [AngularJS](https://angular.io/docs/ts/latest/)
-    * [Bootstrap4](http://getbootstrap.com/components/)
-    * [Google Maps Plugin](https://developers.google.com/maps/documentation/embed/guide)
-* Image Server
+    * [React](https://facebook.github.io/react/)
+    * [Redux](http://redux.js.org/)
+        * [Redux Ducks](https://github.com/erikras/ducks-modular-redux): Useful pattern for Redux
+        * [Flux Standard Actions](https://github.com/acdlite/flux-standard-action): Another useful pattern
+    * [Socket IO](https://www.npmjs.com/package/socket.io-react): For real time goodness
+* Server
     * [NodeJS](https://nodejs.org/dist/latest-v6.x/docs/api/)
-    * [ExpressJS](https://expressjs.com/en/4x/api.html)
-    * [Mongoose](http://mongoosejs.com/docs/guide.html)
-    * [Amazon S3 sdk](https://aws.amazon.com/sdk-for-node-js/)
-    * [Kafka Driver](https://www.npmjs.com/package/kafka-node)
-    * [EXIF Image Data](https://github.com/gomfunkel/node-exif)
-* Image DB
-    * [MongoDB](https://docs.mongodb.com/)
-    * [NoSQL](https://github.com/ramnes/awesome-mongodb)
-* Message Queue
-    * [Kafka](https://kafka.apache.org/documentation)
-* Face Finder
-    * [Flask](http://flask.pocoo.org/docs/0.12/)
-    * [OpenCV](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_tutorials.html)
-        * [Template Matching](http://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_template_matching/py_template_matching.html)
-        * [Face Finding](http://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_objdetect/py_face_detection/py_face_detection.html)
-    * [Python-redis](https://pypi.python.org/pypi/redis)
-* Face Store
-    * [Redis](https://redis.io/documentation)
+    * [ExpressJS](https://expressjs.com/)
+    * [SocketIO](https://socket.io/)
+    * [MongoDB](https://www.mongodb.com/)
+    * [Mongoose](http://mongoosejs.com/)
