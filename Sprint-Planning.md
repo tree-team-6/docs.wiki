@@ -12,3 +12,13 @@ This page will be used to plan what we want to get done before and during the Ha
 * Create Repositories
 * Spin up VMs
 * PR boilerplate code
+
+### Sprint 1 _First 8 hours_
+* ...
+
+### Sprint 2 _Next 16 Hours - Bulk of Work_
+* ...
+
+### Sprint 3 _Last 8 hours - Final Touches_
+* Write Devpost
+* Practice Demo
