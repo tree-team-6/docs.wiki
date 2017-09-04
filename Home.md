@@ -5,10 +5,10 @@ This repo is for storing information for [Boiler Make](https://boilermake.org/)
 
 Please take a look at these other Repos for more information:
 * [Project Description](project-description)
-* [Tech Stack](#Tech Stack)
-* [Project Guidelines](#Best Practices)
+* [Project Guidelines](#best-practices)
+* [Tech Stack](#tech-stack)
 
-###Best Practices
+### Best Practices
 * Keep Master Clean ( i.e. Do not push breaking changes to master)
 * Merge branched into Test. Then merge test into master when a feature is done.
 * Issue specific branch names.
@@ -22,7 +22,7 @@ Please take a look at these other Repos for more information:
     * FeatureV# - Used to store previous working features. Where # is the feature number
         * After merging to `master`, `git checkout -b featureV#` to save working versions
 
-###Tech Stack
+### Tech Stack
 * Client 
     * [EmberJS](https://emberjs.com/api/)
     * [AngularJS](https://angular.io/docs/ts/latest/)
