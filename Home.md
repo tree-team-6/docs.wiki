@@ -5,6 +5,7 @@ This repo is for storing information for [Boiler Make](https://boilermake.org/)
 
 Please take a look at these other Repos for more information:
 * [Project Description](project-description)
+* [Sprint Planning](sprint-planning)
 * [Project Guidelines](#best-practices)
 * [Tech Stack](#tech-stack)
 
