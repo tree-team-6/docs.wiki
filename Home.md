@@ -29,6 +29,7 @@ Please take a look at these other Repos for more information:
     * [Redux](http://redux.js.org/)
         * [Redux Ducks](https://github.com/erikras/ducks-modular-redux): Useful pattern for Redux
         * [Flux Standard Actions](https://github.com/acdlite/flux-standard-action): Another useful pattern
+    * [React Router](https://reacttraining.com/react-router/web): Useful for page navigation
     * [Socket IO](https://www.npmjs.com/package/socket.io-react): For real time goodness
 * Server
     * [NodeJS](https://nodejs.org/dist/latest-v6.x/docs/api/)
